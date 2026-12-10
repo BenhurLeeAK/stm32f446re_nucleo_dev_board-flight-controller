@@ -1,7 +1,7 @@
 # STM32 Flight Controller with Sensor Fusion
 
 Final-year project: a custom flight-controller baseboard for the **STM32 Nucleo-F446RE**,
-with an MPU6050 IMU, a BMP280 barometer and a NEO-7M GPS + compass module.
+with an MPU6050 IMU, a BMP280 barometer and a NEO-M8N GPS module .
 
 The repository holds the PCB design files, the sensor-fusion analysis, and a Python
 simulation of autonomous waypoint navigation.
@@ -37,7 +37,7 @@ simulation of autonomous waypoint navigation.
 ## Sensor fusion
 
 A complementary filter combines the MPU6050 gyroscope and accelerometer for roll and pitch
-(tau = 0.5 s, 200 Hz). The BMP280 gives relative altitude; the GPS and compass give position
+(tau = 0.5 s, 200 Hz). The BMP280 gives relative altitude; the GPS give position
 and heading.
 
 Bench results (MPU6050 + BMP280):
@@ -59,7 +59,7 @@ python make_figs.py   # writes the figures and main_metrics.json
 ```
 
 The simulated drone takes off to 15 m, flies to four waypoints (40,0), (40,40), (0,40), (0,0) m
-and lands. Results with a NEO-7M-class GPS (10 runs): 10 of 10 completed, cross-track error
+and lands. Results with a NEO-M8N class GPS (10 runs): 10 of 10 completed, cross-track error
 4.5 m RMS, landing error 3.6 m. With an ideal GPS the cross-track error drops to 1.1 m, so GPS
 accuracy sets the waypoint accuracy. Airframe, GPS, compass and wind values are assumptions.
 
