@@ -1,0 +1,13 @@
+fixes            1168
+duration_min     20.812
+std_east_m       1.155
+std_north_m      1.616
+std_up_m         1.871
+CEP50_m          1.406
+CEP95_m          3.564
+2DRMS_m          3.973
+max_radial_m     5.009
+sats_mean        12.000
+sats_min         12.000
+hdop_mean        0.547
+speed_mean_kmh   0.078

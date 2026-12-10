@@ -1,0 +1,17 @@
+fixes                    1168.000
+duration_min             20.812
+skip_s                   0.000
+tau_s                    300.000
+baro_rms_m               3.735
+baro_drift_m_per_min     -0.334
+baro_noise_std_m         0.171
+gps_rms_m                2.015
+gps_std_m                1.871
+fused_rms_m              2.181
+fused_drift_m_per_min    -0.195
+fused_noise_std_m        0.171
+fused_rms_tau30_m        1.961
+fused_rms_tau60_m        1.908
+fused_rms_tau120_m       1.920
+fused_rms_tau300_m       2.181
+fused_rms_tau600_m       2.577

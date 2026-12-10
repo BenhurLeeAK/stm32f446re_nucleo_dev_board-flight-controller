@@ -1,0 +1,12 @@
+Straight walk (4 legs, stops at A and B)
+  reference A to B            88.5 m
+  GPS A to B (stop medians)   88.4 m   (-0.1 m, 0.1 %)
+  GPS leg paths               87.9, 86.7, 88.6, 87.1 m   (mean 87.6 m, -1.0 %)
+  stop repeatability          A within 0.5 m (3 visits), B within 0.4 m
+  speed                       0.94 to 1.01 m/s
+Loop
+  reference length            538 m
+  GPS path length             538.4 m  (+0.4 m, +0.1 %)
+  loop closure                0.9 m  (0.17 % of the path)
+  mean speed                  1.08 m/s
+Satellites 12, HDOP 0.5 to 0.6 in both walks.

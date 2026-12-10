@@ -9,7 +9,8 @@ Chain that is simulated (same blocks as the system flow diagram in the report):
   -> waypoint navigation -> cascaded PID -> X-frame motor mixer -> motors.
 
 Noise values for the IMU and barometer come from the bench tests (see PARAMS comments).
-GPS and compass values are datasheet-class assumptions (no GPS data could be recorded).
+The GPS error used in the main run is an assumed value (5 Hz, about 2.5 m); the measured NEO-M8N error
+is used in run_measured.py and run_open.py.
 
 Run:  python3 waypoint_sim.py            (main run, figures, Monte Carlo)
 """
@@ -35,7 +36,7 @@ PARAMS = dict(
     gyro_sigma=0.1 * D2R, gyro_bias=0.3 * D2R,
     # barometer: 12.5 cm noise and -0.114 m/min drift, as measured
     baro_sigma=0.125, baro_drift=-0.114 / 60.0, baro_rate=25.0,
-    # GPS (NEO-7M class, assumed): 5 Hz, ~2.5 m CEP made of slow + white error
+    # GPS (NEO-M8N, assumed value for the main run): 5 Hz, ~2.5 m CEP made of slow + white error
     gps_rate=5.0, gps_white=0.5, gps_ou_sigma=1.5, gps_ou_tau=30.0, gps_scale=1.0,
     mag_sigma=2.0 * D2R, mag_rate=50.0,
     # filters
