@@ -20,6 +20,13 @@ simulation of autonomous waypoint navigation.
 | `docs/photos/` | Photos of the assembled board and the fabricated bare PCB |
 
 ## Hardware
+![Assembled baseboard with Nucleo-F446RE, BMP280 and GPS module](docs/photos/assembled_baseboard_1.jpg)
+
+*Assembled baseboard: Nucleo-F446RE plugged into the PCB, with the BMP280 and the GPS module on the right edge.*
+
+![Assembled baseboard, second view](docs/photos/assembled_baseboard_2.jpg)
+
+*Second view of the assembled baseboard.*
 
 - 2-layer PCB, 120.1 mm x 128.1 mm, plugs onto the Nucleo morpho headers (CN7, CN10).
 - Passive board: it only routes signals, 3.3 V, 5 V and ground to 15 connectors (J1 to J15).
