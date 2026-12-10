@@ -1,0 +1,572 @@
+** Drc report for fc_baseboard.kicad_pcb **
+** Created on 2026-11-03T10:37:59 **
+** Report includes: Errors, Warnings **
+
+** Found 12 DRC violations **
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(127.0000 mm, 145.0000 mm): Footprint MH4
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(105.0000 mm, 145.0000 mm): Footprint MH3
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(127.0000 mm, 27.0000 mm): Footprint MH2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(17.0000 mm, 27.0000 mm): Footprint MH1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.5000 mm, 62.9300 mm): Reference field of CN10
+    @(102.1700 mm, 62.8700 mm): Rectangle of CN10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(41.2100 mm, 62.8700 mm): Rectangle of CN7 on F.Silkscreen
+    @(42.5400 mm, 62.9300 mm): Reference field of CN7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(127.0000 mm, 145.0000 mm): Reference field of MH4
+    @(127.0000 mm, 145.0000 mm): NPTH pad of MH4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(105.0000 mm, 145.0000 mm): Reference field of MH3
+    @(105.0000 mm, 145.0000 mm): NPTH pad of MH3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(127.0000 mm, 27.0000 mm): Reference field of MH2
+    @(127.0000 mm, 27.0000 mm): NPTH pad of MH2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(103.5000 mm, 62.9300 mm): Reference field of CN10
+    @(103.5000 mm, 64.2000 mm): PTH pad 1 [I2C3_SDA] of CN10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(42.5400 mm, 62.9300 mm): Reference field of CN7
+    @(42.5400 mm, 64.2000 mm): PTH pad 1 [USART3_TX] of CN7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.0000 mm, 27.0000 mm): Reference field of MH1
+    @(17.0000 mm, 27.0000 mm): NPTH pad of MH1
+
+** Found 0 unconnected pads **
+
+** Found 170 Footprint errors **
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, double row, 02x19, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(42.5400 mm, 64.2000 mm): Footprint CN7
+[net_conflict]: Pad net (USART3_TX) doesn't match net given by schematic (/USART3_TX)
+    Local override; warning
+    @(42.5400 mm, 64.2000 mm): PTH pad 1 [USART3_TX] of CN7
+[net_conflict]: Pad net (USART3_RX) doesn't match net given by schematic (/USART3_RX)
+    Local override; warning
+    @(45.0800 mm, 64.2000 mm): PTH pad 2 [USART3_RX] of CN7
+[net_conflict]: Pad net (GPIO_PC12) doesn't match net given by schematic (/GPIO_PC12)
+    Local override; warning
+    @(42.5400 mm, 66.7400 mm): PTH pad 3 [GPIO_PC12] of CN7
+[net_conflict]: Pad net (GPIO_PD2) doesn't match net given by schematic (/GPIO_PD2)
+    Local override; warning
+    @(45.0800 mm, 66.7400 mm): PTH pad 4 [GPIO_PD2] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_5-Pad5))
+    Local override; warning
+    @(42.5400 mm, 69.2800 mm): PTH pad 5 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_6-Pad6))
+    Local override; warning
+    @(45.0800 mm, 69.2800 mm): PTH pad 6 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_7-Pad7))
+    Local override; warning
+    @(42.5400 mm, 71.8200 mm): PTH pad 7 [<no net>] of CN7
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(45.0800 mm, 71.8200 mm): PTH pad 8 [GND] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_9-Pad9))
+    Local override; warning
+    @(42.5400 mm, 74.3600 mm): PTH pad 9 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_10-Pad10))
+    Local override; warning
+    @(45.0800 mm, 74.3600 mm): PTH pad 10 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_11-Pad11))
+    Local override; warning
+    @(42.5400 mm, 76.9000 mm): PTH pad 11 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_12-Pad12))
+    Local override; warning
+    @(45.0800 mm, 76.9000 mm): PTH pad 12 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_13-Pad13))
+    Local override; warning
+    @(42.5400 mm, 79.4400 mm): PTH pad 13 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_14-Pad14))
+    Local override; warning
+    @(45.0800 mm, 79.4400 mm): PTH pad 14 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_15-Pad15))
+    Local override; warning
+    @(42.5400 mm, 81.9800 mm): PTH pad 15 [<no net>] of CN7
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(45.0800 mm, 81.9800 mm): PTH pad 16 [+3V3] of CN7
+[net_conflict]: Pad net (TIM2_CH1_PA15) doesn't match net given by schematic (/TIM2_CH1_PA15)
+    Local override; warning
+    @(42.5400 mm, 84.5200 mm): PTH pad 17 [TIM2_CH1_PA15] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_18-Pad18))
+    Local override; warning
+    @(45.0800 mm, 84.5200 mm): PTH pad 18 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_19-Pad19))
+    Local override; warning
+    @(42.5400 mm, 87.0600 mm): PTH pad 19 [<no net>] of CN7
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(45.0800 mm, 87.0600 mm): PTH pad 20 [GND] of CN7
+[net_conflict]: Pad net (TIM4_CH2_PB7) doesn't match net given by schematic (/TIM4_CH2_PB7)
+    Local override; warning
+    @(42.5400 mm, 89.6000 mm): PTH pad 21 [TIM4_CH2_PB7] of CN7
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(45.0800 mm, 89.6000 mm): PTH pad 22 [GND] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_23-Pad23))
+    Local override; warning
+    @(42.5400 mm, 92.1400 mm): PTH pad 23 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_24-Pad24))
+    Local override; warning
+    @(45.0800 mm, 92.1400 mm): PTH pad 24 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_25-Pad25))
+    Local override; warning
+    @(42.5400 mm, 94.6800 mm): PTH pad 25 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_26-Pad26))
+    Local override; warning
+    @(45.0800 mm, 94.6800 mm): PTH pad 26 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_27-Pad27))
+    Local override; warning
+    @(42.5400 mm, 97.2200 mm): PTH pad 27 [<no net>] of CN7
+[net_conflict]: Pad net (ADC_PA0) doesn't match net given by schematic (/ADC_PA0)
+    Local override; warning
+    @(45.0800 mm, 97.2200 mm): PTH pad 28 [ADC_PA0] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_29-Pad29))
+    Local override; warning
+    @(42.5400 mm, 99.7600 mm): PTH pad 29 [<no net>] of CN7
+[net_conflict]: Pad net (ADC_PA1) doesn't match net given by schematic (/ADC_PA1)
+    Local override; warning
+    @(45.0800 mm, 99.7600 mm): PTH pad 30 [ADC_PA1] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_31-Pad31))
+    Local override; warning
+    @(42.5400 mm, 102.3000 mm): PTH pad 31 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_32-Pad32))
+    Local override; warning
+    @(45.0800 mm, 102.3000 mm): PTH pad 32 [<no net>] of CN7
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN7-Pin_33-Pad33))
+    Local override; warning
+    @(42.5400 mm, 104.8400 mm): PTH pad 33 [<no net>] of CN7
+[net_conflict]: Pad net (ESC3) doesn't match net given by schematic (/ESC3)
+    Local override; warning
+    @(45.0800 mm, 104.8400 mm): PTH pad 34 [ESC3] of CN7
+[net_conflict]: Pad net (GPIO_PC2) doesn't match net given by schematic (/GPIO_PC2)
+    Local override; warning
+    @(42.5400 mm, 107.3800 mm): PTH pad 35 [GPIO_PC2] of CN7
+[net_conflict]: Pad net (ADC_PC1) doesn't match net given by schematic (/ADC_PC1)
+    Local override; warning
+    @(45.0800 mm, 107.3800 mm): PTH pad 36 [ADC_PC1] of CN7
+[net_conflict]: Pad net (GPIO_PC3) doesn't match net given by schematic (/GPIO_PC3)
+    Local override; warning
+    @(42.5400 mm, 109.9200 mm): PTH pad 37 [GPIO_PC3] of CN7
+[net_conflict]: Pad net (ADC_PC0) doesn't match net given by schematic (/ADC_PC0)
+    Local override; warning
+    @(45.0800 mm, 109.9200 mm): PTH pad 38 [ADC_PC0] of CN7
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, double row, 02x19, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(103.5000 mm, 64.2000 mm): Footprint CN10
+[net_conflict]: Pad net (I2C3_SDA) doesn't match net given by schematic (/I2C3_SDA)
+    Local override; warning
+    @(103.5000 mm, 64.2000 mm): PTH pad 1 [I2C3_SDA] of CN10
+[net_conflict]: Pad net (GPIO_PC8) doesn't match net given by schematic (/GPIO_PC8)
+    Local override; warning
+    @(106.0400 mm, 64.2000 mm): PTH pad 2 [GPIO_PC8] of CN10
+[net_conflict]: Pad net (I2C1_SCL) doesn't match net given by schematic (/I2C1_SCL)
+    Local override; warning
+    @(103.5000 mm, 66.7400 mm): PTH pad 3 [I2C1_SCL] of CN10
+[net_conflict]: Pad net (USART6_TX) doesn't match net given by schematic (/USART6_TX)
+    Local override; warning
+    @(106.0400 mm, 66.7400 mm): PTH pad 4 [USART6_TX] of CN10
+[net_conflict]: Pad net (I2C1_SDA) doesn't match net given by schematic (/I2C1_SDA)
+    Local override; warning
+    @(103.5000 mm, 69.2800 mm): PTH pad 5 [I2C1_SDA] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_6-Pad6))
+    Local override; warning
+    @(106.0400 mm, 69.2800 mm): PTH pad 6 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_7-Pad7))
+    Local override; warning
+    @(103.5000 mm, 71.8200 mm): PTH pad 7 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_8-Pad8))
+    Local override; warning
+    @(106.0400 mm, 71.8200 mm): PTH pad 8 [<no net>] of CN10
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(103.5000 mm, 74.3600 mm): PTH pad 9 [GND] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_10-Pad10))
+    Local override; warning
+    @(106.0400 mm, 74.3600 mm): PTH pad 10 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_11-Pad11))
+    Local override; warning
+    @(103.5000 mm, 76.9000 mm): PTH pad 11 [<no net>] of CN10
+[net_conflict]: Pad net (CAN1_TX) doesn't match net given by schematic (/CAN1_TX)
+    Local override; warning
+    @(106.0400 mm, 76.9000 mm): PTH pad 12 [CAN1_TX] of CN10
+[net_conflict]: Pad net (ESC1) doesn't match net given by schematic (/ESC1)
+    Local override; warning
+    @(103.5000 mm, 79.4400 mm): PTH pad 13 [ESC1] of CN10
+[net_conflict]: Pad net (CAN1_RX) doesn't match net given by schematic (/CAN1_RX)
+    Local override; warning
+    @(106.0400 mm, 79.4400 mm): PTH pad 14 [CAN1_RX] of CN10
+[net_conflict]: Pad net (ESC2) doesn't match net given by schematic (/ESC2)
+    Local override; warning
+    @(103.5000 mm, 81.9800 mm): PTH pad 15 [ESC2] of CN10
+[net_conflict]: Pad net (SPI2_CS) doesn't match net given by schematic (/SPI2_CS)
+    Local override; warning
+    @(106.0400 mm, 81.9800 mm): PTH pad 16 [SPI2_CS] of CN10
+[net_conflict]: Pad net (TIM4_CH1_PB6) doesn't match net given by schematic (/TIM4_CH1_PB6)
+    Local override; warning
+    @(103.5000 mm, 84.5200 mm): PTH pad 17 [TIM4_CH1_PB6] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_18-Pad18))
+    Local override; warning
+    @(106.0400 mm, 84.5200 mm): PTH pad 18 [<no net>] of CN10
+[net_conflict]: Pad net (USART6_RX) doesn't match net given by schematic (/USART6_RX)
+    Local override; warning
+    @(103.5000 mm, 87.0600 mm): PTH pad 19 [USART6_RX] of CN10
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(106.0400 mm, 87.0600 mm): PTH pad 20 [GND] of CN10
+[net_conflict]: Pad net (USART1_TX) doesn't match net given by schematic (/USART1_TX)
+    Local override; warning
+    @(103.5000 mm, 89.6000 mm): PTH pad 21 [USART1_TX] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_22-Pad22))
+    Local override; warning
+    @(106.0400 mm, 89.6000 mm): PTH pad 22 [<no net>] of CN10
+[net_conflict]: Pad net (I2C3_SCL) doesn't match net given by schematic (/I2C3_SCL)
+    Local override; warning
+    @(103.5000 mm, 92.1400 mm): PTH pad 23 [I2C3_SCL] of CN10
+[net_conflict]: Pad net (ESC4) doesn't match net given by schematic (/ESC4)
+    Local override; warning
+    @(106.0400 mm, 92.1400 mm): PTH pad 24 [ESC4] of CN10
+[net_conflict]: Pad net (TIM2_CH3_PB10) doesn't match net given by schematic (/TIM2_CH3_PB10)
+    Local override; warning
+    @(103.5000 mm, 94.6800 mm): PTH pad 25 [TIM2_CH3_PB10] of CN10
+[net_conflict]: Pad net (SPI2_MOSI) doesn't match net given by schematic (/SPI2_MOSI)
+    Local override; warning
+    @(106.0400 mm, 94.6800 mm): PTH pad 26 [SPI2_MOSI] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_27-Pad27))
+    Local override; warning
+    @(103.5000 mm, 97.2200 mm): PTH pad 27 [<no net>] of CN10
+[net_conflict]: Pad net (SPI2_MISO) doesn't match net given by schematic (/SPI2_MISO)
+    Local override; warning
+    @(106.0400 mm, 97.2200 mm): PTH pad 28 [SPI2_MISO] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_29-Pad29))
+    Local override; warning
+    @(103.5000 mm, 99.7600 mm): PTH pad 29 [<no net>] of CN10
+[net_conflict]: Pad net (SPI2_SCK) doesn't match net given by schematic (/SPI2_SCK)
+    Local override; warning
+    @(106.0400 mm, 99.7600 mm): PTH pad 30 [SPI2_SCK] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_31-Pad31))
+    Local override; warning
+    @(103.5000 mm, 102.3000 mm): PTH pad 31 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_32-Pad32))
+    Local override; warning
+    @(106.0400 mm, 102.3000 mm): PTH pad 32 [<no net>] of CN10
+[net_conflict]: Pad net (USART1_RX) doesn't match net given by schematic (/USART1_RX)
+    Local override; warning
+    @(103.5000 mm, 104.8400 mm): PTH pad 33 [USART1_RX] of CN10
+[net_conflict]: Pad net (MPU_INT) doesn't match net given by schematic (/MPU_INT)
+    Local override; warning
+    @(106.0400 mm, 104.8400 mm): PTH pad 34 [MPU_INT] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_35-Pad35))
+    Local override; warning
+    @(103.5000 mm, 107.3800 mm): PTH pad 35 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_36-Pad36))
+    Local override; warning
+    @(106.0400 mm, 107.3800 mm): PTH pad 36 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_37-Pad37))
+    Local override; warning
+    @(103.5000 mm, 109.9200 mm): PTH pad 37 [<no net>] of CN10
+[net_conflict]: Pad missing net given by schematic (unconnected-(CN10-Pin_38-Pad38))
+    Local override; warning
+    @(106.0400 mm, 109.9200 mm): PTH pad 38 [<no net>] of CN10
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(34.0000 mm, 40.0000 mm): Footprint J1
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(34.0000 mm, 40.0000 mm): PTH pad 1 [+3V3] of J1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(34.0000 mm, 42.5400 mm): PTH pad 2 [GND] of J1
+[net_conflict]: Pad net (I2C1_SCL) doesn't match net given by schematic (/I2C1_SCL)
+    Local override; warning
+    @(34.0000 mm, 45.0800 mm): PTH pad 3 [I2C1_SCL] of J1
+[net_conflict]: Pad net (I2C1_SDA) doesn't match net given by schematic (/I2C1_SDA)
+    Local override; warning
+    @(34.0000 mm, 47.6200 mm): PTH pad 4 [I2C1_SDA] of J1
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-Pin_5-Pad5))
+    Local override; warning
+    @(34.0000 mm, 50.1600 mm): PTH pad 5 [<no net>] of J1
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-Pin_6-Pad6))
+    Local override; warning
+    @(34.0000 mm, 52.7000 mm): PTH pad 6 [<no net>] of J1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(34.0000 mm, 55.2400 mm): PTH pad 7 [GND] of J1
+[net_conflict]: Pad net (MPU_INT) doesn't match net given by schematic (/MPU_INT)
+    Local override; warning
+    @(34.0000 mm, 57.7800 mm): PTH pad 8 [MPU_INT] of J1
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(34.0000 mm, 66.0000 mm): Footprint J2
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(34.0000 mm, 66.0000 mm): PTH pad 1 [+3V3] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(34.0000 mm, 68.5400 mm): PTH pad 2 [GND] of J2
+[net_conflict]: Pad net (I2C1_SCL) doesn't match net given by schematic (/I2C1_SCL)
+    Local override; warning
+    @(34.0000 mm, 71.0800 mm): PTH pad 3 [I2C1_SCL] of J2
+[net_conflict]: Pad net (I2C1_SDA) doesn't match net given by schematic (/I2C1_SDA)
+    Local override; warning
+    @(34.0000 mm, 73.6200 mm): PTH pad 4 [I2C1_SDA] of J2
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(34.0000 mm, 76.1600 mm): PTH pad 5 [+3V3] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(34.0000 mm, 78.7000 mm): PTH pad 6 [GND] of J2
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(34.0000 mm, 88.0000 mm): Footprint J3
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(34.0000 mm, 88.0000 mm): PTH pad 1 [+3V3] of J3
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(34.0000 mm, 90.5400 mm): PTH pad 2 [GND] of J3
+[net_conflict]: Pad net (USART1_RX) doesn't match net given by schematic (/USART1_RX)
+    Local override; warning
+    @(34.0000 mm, 93.0800 mm): PTH pad 3 [USART1_RX] of J3
+[net_conflict]: Pad net (USART1_TX) doesn't match net given by schematic (/USART1_TX)
+    Local override; warning
+    @(34.0000 mm, 95.6200 mm): PTH pad 4 [USART1_TX] of J3
+[net_conflict]: Pad net (I2C1_SCL) doesn't match net given by schematic (/I2C1_SCL)
+    Local override; warning
+    @(34.0000 mm, 98.1600 mm): PTH pad 5 [I2C1_SCL] of J3
+[net_conflict]: Pad net (I2C1_SDA) doesn't match net given by schematic (/I2C1_SDA)
+    Local override; warning
+    @(34.0000 mm, 100.7000 mm): PTH pad 6 [I2C1_SDA] of J3
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(124.0000 mm, 50.0000 mm): Footprint J4
+[net_conflict]: Pad net (ESC1) doesn't match net given by schematic (/ESC1)
+    Local override; warning
+    @(124.0000 mm, 50.0000 mm): PTH pad 1 [ESC1] of J4
+[net_conflict]: Pad missing net given by schematic (unconnected-(J4-Pin_2-Pad2))
+    Local override; warning
+    @(124.0000 mm, 52.5400 mm): PTH pad 2 [<no net>] of J4
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(124.0000 mm, 55.0800 mm): PTH pad 3 [GND] of J4
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(124.0000 mm, 62.0000 mm): Footprint J5
+[net_conflict]: Pad net (ESC2) doesn't match net given by schematic (/ESC2)
+    Local override; warning
+    @(124.0000 mm, 62.0000 mm): PTH pad 1 [ESC2] of J5
+[net_conflict]: Pad missing net given by schematic (unconnected-(J5-Pin_2-Pad2))
+    Local override; warning
+    @(124.0000 mm, 64.5400 mm): PTH pad 2 [<no net>] of J5
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(124.0000 mm, 67.0800 mm): PTH pad 3 [GND] of J5
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(124.0000 mm, 74.0000 mm): Footprint J6
+[net_conflict]: Pad net (ESC3) doesn't match net given by schematic (/ESC3)
+    Local override; warning
+    @(124.0000 mm, 74.0000 mm): PTH pad 1 [ESC3] of J6
+[net_conflict]: Pad missing net given by schematic (unconnected-(J6-Pin_2-Pad2))
+    Local override; warning
+    @(124.0000 mm, 76.5400 mm): PTH pad 2 [<no net>] of J6
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(124.0000 mm, 79.0800 mm): PTH pad 3 [GND] of J6
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(124.0000 mm, 86.0000 mm): Footprint J7
+[net_conflict]: Pad net (ESC4) doesn't match net given by schematic (/ESC4)
+    Local override; warning
+    @(124.0000 mm, 86.0000 mm): PTH pad 1 [ESC4] of J7
+[net_conflict]: Pad missing net given by schematic (unconnected-(J7-Pin_2-Pad2))
+    Local override; warning
+    @(124.0000 mm, 88.5400 mm): PTH pad 2 [<no net>] of J7
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(124.0000 mm, 91.0800 mm): PTH pad 3 [GND] of J7
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(20.0000 mm, 128.0000 mm): Footprint J8
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(20.0000 mm, 128.0000 mm): PTH pad 1 [+3V3] of J8
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(22.5400 mm, 128.0000 mm): PTH pad 2 [GND] of J8
+[net_conflict]: Pad net (I2C3_SCL) doesn't match net given by schematic (/I2C3_SCL)
+    Local override; warning
+    @(25.0800 mm, 128.0000 mm): PTH pad 3 [I2C3_SCL] of J8
+[net_conflict]: Pad net (I2C3_SDA) doesn't match net given by schematic (/I2C3_SDA)
+    Local override; warning
+    @(27.6200 mm, 128.0000 mm): PTH pad 4 [I2C3_SDA] of J8
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(38.0000 mm, 128.0000 mm): Footprint J9
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(38.0000 mm, 128.0000 mm): PTH pad 1 [+3V3] of J9
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(40.5400 mm, 128.0000 mm): PTH pad 2 [GND] of J9
+[net_conflict]: Pad net (USART6_TX) doesn't match net given by schematic (/USART6_TX)
+    Local override; warning
+    @(43.0800 mm, 128.0000 mm): PTH pad 3 [USART6_TX] of J9
+[net_conflict]: Pad net (USART6_RX) doesn't match net given by schematic (/USART6_RX)
+    Local override; warning
+    @(45.6200 mm, 128.0000 mm): PTH pad 4 [USART6_RX] of J9
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(56.0000 mm, 128.0000 mm): Footprint J10
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(56.0000 mm, 128.0000 mm): PTH pad 1 [+3V3] of J10
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(58.5400 mm, 128.0000 mm): PTH pad 2 [GND] of J10
+[net_conflict]: Pad net (USART3_TX) doesn't match net given by schematic (/USART3_TX)
+    Local override; warning
+    @(61.0800 mm, 128.0000 mm): PTH pad 3 [USART3_TX] of J10
+[net_conflict]: Pad net (USART3_RX) doesn't match net given by schematic (/USART3_RX)
+    Local override; warning
+    @(63.6200 mm, 128.0000 mm): PTH pad 4 [USART3_RX] of J10
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(74.0000 mm, 128.0000 mm): Footprint J11
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(74.0000 mm, 128.0000 mm): PTH pad 1 [+3V3] of J11
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(76.5400 mm, 128.0000 mm): PTH pad 2 [GND] of J11
+[net_conflict]: Pad net (CAN1_RX) doesn't match net given by schematic (/CAN1_RX)
+    Local override; warning
+    @(79.0800 mm, 128.0000 mm): PTH pad 3 [CAN1_RX] of J11
+[net_conflict]: Pad net (CAN1_TX) doesn't match net given by schematic (/CAN1_TX)
+    Local override; warning
+    @(81.6200 mm, 128.0000 mm): PTH pad 4 [CAN1_TX] of J11
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(92.0000 mm, 128.0000 mm): Footprint J12
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(92.0000 mm, 128.0000 mm): PTH pad 1 [+3V3] of J12
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(94.5400 mm, 128.0000 mm): PTH pad 2 [GND] of J12
+[net_conflict]: Pad net (SPI2_SCK) doesn't match net given by schematic (/SPI2_SCK)
+    Local override; warning
+    @(97.0800 mm, 128.0000 mm): PTH pad 3 [SPI2_SCK] of J12
+[net_conflict]: Pad net (SPI2_MISO) doesn't match net given by schematic (/SPI2_MISO)
+    Local override; warning
+    @(99.6200 mm, 128.0000 mm): PTH pad 4 [SPI2_MISO] of J12
+[net_conflict]: Pad net (SPI2_MOSI) doesn't match net given by schematic (/SPI2_MOSI)
+    Local override; warning
+    @(102.1600 mm, 128.0000 mm): PTH pad 5 [SPI2_MOSI] of J12
+[net_conflict]: Pad net (SPI2_CS) doesn't match net given by schematic (/SPI2_CS)
+    Local override; warning
+    @(104.7000 mm, 128.0000 mm): PTH pad 6 [SPI2_CS] of J12
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(20.0000 mm, 140.0000 mm): Footprint J13
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(20.0000 mm, 140.0000 mm): PTH pad 1 [+3V3] of J13
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(22.5400 mm, 140.0000 mm): PTH pad 2 [GND] of J13
+[net_conflict]: Pad net (ADC_PC0) doesn't match net given by schematic (/ADC_PC0)
+    Local override; warning
+    @(25.0800 mm, 140.0000 mm): PTH pad 3 [ADC_PC0] of J13
+[net_conflict]: Pad net (ADC_PC1) doesn't match net given by schematic (/ADC_PC1)
+    Local override; warning
+    @(27.6200 mm, 140.0000 mm): PTH pad 4 [ADC_PC1] of J13
+[net_conflict]: Pad net (ADC_PA0) doesn't match net given by schematic (/ADC_PA0)
+    Local override; warning
+    @(30.1600 mm, 140.0000 mm): PTH pad 5 [ADC_PA0] of J13
+[net_conflict]: Pad net (ADC_PA1) doesn't match net given by schematic (/ADC_PA1)
+    Local override; warning
+    @(32.7000 mm, 140.0000 mm): PTH pad 6 [ADC_PA1] of J13
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(42.0000 mm, 140.0000 mm): Footprint J14
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(42.0000 mm, 140.0000 mm): PTH pad 1 [+3V3] of J14
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(44.5400 mm, 140.0000 mm): PTH pad 2 [GND] of J14
+[net_conflict]: Pad net (TIM4_CH1_PB6) doesn't match net given by schematic (/TIM4_CH1_PB6)
+    Local override; warning
+    @(47.0800 mm, 140.0000 mm): PTH pad 3 [TIM4_CH1_PB6] of J14
+[net_conflict]: Pad net (TIM4_CH2_PB7) doesn't match net given by schematic (/TIM4_CH2_PB7)
+    Local override; warning
+    @(49.6200 mm, 140.0000 mm): PTH pad 4 [TIM4_CH2_PB7] of J14
+[net_conflict]: Pad net (TIM2_CH1_PA15) doesn't match net given by schematic (/TIM2_CH1_PA15)
+    Local override; warning
+    @(52.1600 mm, 140.0000 mm): PTH pad 5 [TIM2_CH1_PA15] of J14
+[net_conflict]: Pad net (TIM2_CH3_PB10) doesn't match net given by schematic (/TIM2_CH3_PB10)
+    Local override; warning
+    @(54.7000 mm, 140.0000 mm): PTH pad 6 [TIM2_CH3_PB10] of J14
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)')
+    Local override; warning
+    @(64.0000 mm, 140.0000 mm): Footprint J15
+[net_conflict]: Pad net (+3V3) doesn't match net given by schematic (/+3V3)
+    Local override; warning
+    @(64.0000 mm, 140.0000 mm): PTH pad 1 [+3V3] of J15
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(66.5400 mm, 140.0000 mm): PTH pad 2 [GND] of J15
+[net_conflict]: Pad net (GPIO_PC2) doesn't match net given by schematic (/GPIO_PC2)
+    Local override; warning
+    @(69.0800 mm, 140.0000 mm): PTH pad 3 [GPIO_PC2] of J15
+[net_conflict]: Pad net (GPIO_PC3) doesn't match net given by schematic (/GPIO_PC3)
+    Local override; warning
+    @(71.6200 mm, 140.0000 mm): PTH pad 4 [GPIO_PC3] of J15
+[net_conflict]: Pad net (GPIO_PC8) doesn't match net given by schematic (/GPIO_PC8)
+    Local override; warning
+    @(74.1600 mm, 140.0000 mm): PTH pad 5 [GPIO_PC8] of J15
+[net_conflict]: Pad net (GPIO_PC12) doesn't match net given by schematic (/GPIO_PC12)
+    Local override; warning
+    @(76.7000 mm, 140.0000 mm): PTH pad 6 [GPIO_PC12] of J15
+[net_conflict]: Pad net (GPIO_PD2) doesn't match net given by schematic (/GPIO_PD2)
+    Local override; warning
+    @(79.2400 mm, 140.0000 mm): PTH pad 7 [GPIO_PD2] of J15
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(127.0000 mm, 145.0000 mm): Footprint MH4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(105.0000 mm, 145.0000 mm): Footprint MH3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(127.0000 mm, 27.0000 mm): Footprint MH2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(17.0000 mm, 27.0000 mm): Footprint MH1
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

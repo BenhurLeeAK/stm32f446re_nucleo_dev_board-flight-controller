@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "fc_parts")(type "KiCad")(uri "C:/Users/benhu/Desktop/Final year project/fc_baseboard/fc_parts.pretty")(options "")(descr ""))
+)
